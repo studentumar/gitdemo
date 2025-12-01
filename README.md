@@ -1,2 +1,2 @@
 # gitdemo
-demo of git and version control
+demo of git & version control
